@@ -1,0 +1,2 @@
+- Check requirements for face image
+- Is the image simply resized to 300x300 before face detection?
